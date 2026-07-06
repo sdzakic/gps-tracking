@@ -6,3 +6,5 @@ SQLAlchemy==2.0.48
 alembic==1.18.4
 # Potrebno samo ako koristiš MySQL (XAMPP) umjesto SQLite:
 PyMySQL==1.1.2
+# Potreban za MySQL 8 caching_sha2_password autentikaciju (inače PyMySQL ne može spojiti)
+cryptography==44.0.0
